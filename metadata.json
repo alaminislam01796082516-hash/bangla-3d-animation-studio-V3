@@ -1,0 +1,6 @@
+{
+  "name": "Bangla 3D Animation Studio",
+  "description": "A peaceful 3D open-world sightseeing and living Bangladeshi village-city exploration studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
